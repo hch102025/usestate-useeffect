@@ -1,0 +1,26 @@
+.container {
+	background-color: rgb(255, 228, 189);
+	color: black;
+}
+.button {
+	background-color: transparent;
+	transition: transform 0.23s ease;
+}
+
+.button:hover {
+	border: none;
+	transform: scale(1.04);
+}
+
+.button:active {
+	transform: scale(1);
+}
+
+.button:focus,
+.button:focus-visible {
+	outline: none;
+}
+
+.count {
+	font-size: 40px;
+}
